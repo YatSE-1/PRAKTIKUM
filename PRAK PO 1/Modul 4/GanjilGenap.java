@@ -5,9 +5,9 @@ public class GanjilGenap {
         System.out.print("Berapa Angka nya? : ");
         int angka = input.nextInt();
         if (angka % 2 == 0){
-            System.out.print(angka + "Adalah Bilangan Genap.");
+            System.out.print(angka + " EVEN");
         }else{
-            System.out.print(angka + "Bilangan adalah Ganjil.");
+            System.out.print(angka + " ODD");
         }
     }
 }
