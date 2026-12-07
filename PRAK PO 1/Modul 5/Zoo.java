@@ -1,5 +1,10 @@
+import Horse.Horse;
+import Kangaroo.Kangaroo;
+// import Kucing.Kucing;  // sesuaikan package Kucing Anda
+
 public class Zoo {
     public static void main(String[] args) {
+
         Kucing michael = new Kucing();
         michael.nama = "Michael";
         michael.warnaBulu = "Hitam";
@@ -8,6 +13,8 @@ public class Zoo {
         michael.diadops("Setya");
         michael.cetakInformatsi();
 
+        System.out.println();
+
         Kangaroo joey = new Kangaroo();
         joey.name = "Joey";
         joey.color = "Coklat";
@@ -15,6 +22,8 @@ public class Zoo {
         joey.weight = 35.0;
         joey.adopt("Budi");
         joey.printInformation();
+
+        System.out.println();
 
         Horse spirit = new Horse();
         spirit.name = "Spirit";
